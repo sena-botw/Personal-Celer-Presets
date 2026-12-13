@@ -3,7 +3,7 @@ icons:
 
 tags:
   counter-warp:
-    color: cyan
+    background: cyan
     split-type: Warp
 
 splits:
