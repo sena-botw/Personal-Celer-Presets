@@ -1,6 +1,14 @@
 icons:
   warp: https://icons.pistonite.org/icon/location.travel_medallion.none.69a2d5.c1fefe.69a2d5.c1fefe.69a2d5.c1fefe.png
 
+tags:
+  counter-warp:
+    color: cyan
+    split-type: Warp
+
+splits:
+  - counter-warp
+
 presets:
   Warp3:
     text: 'ワープ: .cyan($(0))'
