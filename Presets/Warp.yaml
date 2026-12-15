@@ -11,20 +11,29 @@ splits:
 
 presets:
   Warp3:
-    text: 'ワープ: .cyan($(0))'
+    text: 'ワープ - .cyan($(0))'
     icon: warp
     movements:
       - to: [$(1),$(2),$(3)]
         warp: true
     comment: .dir([$(4)])
   Warp:
-    text: 'ワープ: .cyan($(0))'
+    text: 'ワープ - .cyan($(0))'
     icon: warp
     movements:
       - to: [$(1),$(2)]
         warp: true
     comment: .dir([$(3)])
+  WarpSplit:
+    text: 'ワープ - .cyan($(0))'
+    icon-doc: warp
+    comment: .dir([$(1)])
+    counter: .counter-warp()
   _Warp:
+    Split:
+      presets: _Warp::$(0)
+      comment: .dir([$(1)])
+      counter: .counter-warp()
     _TechLab:
       Akkala:
         presets: _Warp<アッカレ古代研究所,4522.01,3166.63,$(0)>
