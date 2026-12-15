@@ -57,4 +57,3 @@ presets:
           - _MappctCalculate<0>
           - _WarpSplit<$(0)>
         comment: '.dir([$(1)]) - Map%: .var(pad 3:last3:map-floor).val(.).var(pad02:last2:map-mul-100).val(%) $(2)'
-        counter: .counter-warp()
