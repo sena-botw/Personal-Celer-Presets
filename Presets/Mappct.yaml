@@ -50,3 +50,10 @@ presets:
         - _MappctCalculate<0>
         - _Warp::$(0)
       comment: '.dir([$(1)]) - Map%: .var(pad 3:last3:map-floor).val(.).var(pad02:last2:map-mul-100).val(%) $(2)'
+
+    _Warp:
+      _Split:
+        presets:
+          - _MappctCalculate<0>
+          - _Warp::Split::$(0)
+        comment: '.dir([$(1)]) - Map%: .var(pad 3:last3:map-floor).val(.).var(pad02:last2:map-mul-100).val(%) $(2)'
